@@ -62,7 +62,7 @@ python survey_analysis.py --input 问卷数据.xlsx --out output
 | --- | --- |
 | `output/summary.md` | 全部核心指标的文字摘要 |
 | `output/tidy_survey.csv` | 还原后的长表数据 |
-| `output/figures/fig1–7.png` | 样本结构、使用频率、遭遇率、感受、量分、线索图 |
+| `figures/fig1–7.png` | 样本结构、使用频率、遭遇率、感受、量表均分、判断线索（已入库，可直接查看） |
 
 ## 局限
 
