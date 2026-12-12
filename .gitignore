@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+*.egg-info/
+
+# Keil / 嵌入式
+Objects/
+Listings/
+*.uvguix.*
+*.hex
+*.bin
+*.axf
+
+# Altium / 立创EDA
+Project Outputs/
+History/
+*.pcbpreview
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+
+# 系统
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# 敏感信息
+.env
+*密码*
+*账号*
